@@ -1,3 +1,4 @@
+'''
 upstream polaris {
     server 127.0.0.1:5050 fail_timeout=0;
     keepalive 32;
@@ -40,3 +41,4 @@ server {
     server_name player.hleaf.xyz;
     return 404; # managed by Certbot
 }
+'''
